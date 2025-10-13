@@ -27,6 +27,7 @@ gem "thruster", require: false
 
 gem 'devise'
 gem 'doorkeeper'
+gem 'doorkeeper-openid_connect'
 
 group :development, :test do
   gem "debug", platforms: %i[ mri windows ], require: "debug/prelude"
