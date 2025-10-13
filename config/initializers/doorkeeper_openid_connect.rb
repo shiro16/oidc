@@ -5,11 +5,7 @@ Doorkeeper::OpenidConnect.configure do
     'issuer string'
   end
 
-  signing_key <<~KEY
-    -----BEGIN RSA PRIVATE KEY-----
-    ....
-    -----END RSA PRIVATE KEY-----
-  KEY
+  signing_key File.read(Rails.root.join("config/jwt_rsa.pem"))
 
   subject_types_supported [:public]
 
